@@ -1,0 +1,13 @@
+3 hawaiian
+1 margherita
+2 tuna
+1 pepperoni
+1 tuna
+4 mushroom
+4 fourcheese
+1 pepperoni
+1 fourcheese
+3 hawaiian
+2 tuna
+2 margherita
+2 mushroom
